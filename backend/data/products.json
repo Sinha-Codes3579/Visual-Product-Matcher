@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p1",
+    "name": "Red Sneakers",
+    "category": "footwear",
+    "price": 59.99,
+    "image_path": "data/images/red_sneakers.jpg"
+  },
+  {
+    "id": "p2",
+    "name": "Blue Hoodie",
+    "category": "apparel",
+    "price": 39.99,
+    "image_path": "data/images/blue_hoodie.jpg"
+  },
+  {
+    "id": "p3",
+    "name": "Black Cap",
+    "category": "accessories",
+    "price": 14.99,
+    "image_path": "data/images/black_cap.jpg"
+  }
+]
